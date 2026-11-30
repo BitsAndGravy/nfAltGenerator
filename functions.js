@@ -121,10 +121,10 @@ function getAlternatives() {
 
     // Remove extra text
     for (i=0; i < allDrugs.length; i++) {
-        allDrugs[i] = allDrugs[i].replace('(', '');
-        allDrugs[i] = allDrugs[i].replace(')', '');
-        allDrugs[i] = allDrugs[i].replace('[', '');
-        allDrugs[i] = allDrugs[i].replace(']', '');
+        allDrugs[i] = allDrugs[i].replaceAll('(', '');
+        allDrugs[i] = allDrugs[i].replaceAll(')', '');
+        allDrugs[i] = allDrugs[i].replaceAll('[', '');
+        allDrugs[i] = allDrugs[i].replaceAll(']', '');
 
         // Going longest to shortest, otherwise shrter text would leave short text blobs from longer text
         allDrugs[i] = allDrugs[i].replace('the following medications may be requested through a prior authorization for members age 35', ''); // Acne, topical, age 35 and older                
@@ -141,6 +141,8 @@ function getAlternatives() {
         allDrugs[i] = allDrugs[i].replace('or inability to use all alternatives', '');
         allDrugs[i] = allDrugs[i].replace('taken together at the same time', ''); // i.e. Diclegis
         allDrugs[i] = allDrugs[i].replace('the individual ingredients ', '');
+        allDrugs[i] = allDrugs[i].replace('milligrams', '');
+        allDrugs[i] = allDrugs[i].replace('milligram', '');
         allDrugs[i] = allDrugs[i].replace('older', ''); // Acne, topical, age 35 and older
     }
 
