@@ -66,7 +66,7 @@ function getAlternatives() {
     let noSuchAs = [];
     let noSeparately = [];
     let allDrugs = [];
-    let allDrugsNoNumbers = [];
+    //let allDrugsNoNumbers = [];
     let dosageFormulationsList = [
         'capsule',
         'capsules',
@@ -76,6 +76,7 @@ function getAlternatives() {
         'flextouch',
         'penfill',
         'penfill)',
+        'solution',
         'suspension',
         'tablet',
         'tablets',
@@ -215,7 +216,7 @@ function getAlternatives() {
     }
     
     // Sort alphabetically
-    let drugListSorted = allDrugs.sort();     
+    allDrugs.sort();     
 
     // Add each drug to the page
     for(i = 0; i < allDrugs.length; i++) {     
