@@ -29,13 +29,13 @@ button {
     background-image: linear-gradient(var(--button-background-gradient));
     color: var(--button-text);
     box-shadow: 0px 2px 4px var(--main-shadow-color);
-    padding: 15px;
+    padding: 8px;
     border: 1px solid var(--input-border-color);
     border-radius: 5px;
     width: 100px;
     margin-right: 20px;
     transition: all 0.1s ease-out;
-    font-size: 16px;
+    font-size: 15px;
 }
 
 button:hover {
