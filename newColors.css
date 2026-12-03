@@ -54,7 +54,7 @@
 
 [data-theme='black-dark'] {
     --main-background-gradient: #404040;
-    --main-shadow-color: black;
+    --main-shadow-color: #202020;
 
     /* Container for all ocntents (header, textarea, result, extras) */
     --body-background-gradient: #202020;
@@ -187,7 +187,7 @@
 [data-theme='indigo-dark'] {
     /* For items with 'gradient', use one color for solid, multiple colors for gradient top-down */
     --main-background-gradient: #212048, #34325a, #34325a, #a47889;;
-    --main-shadow-color: black;
+    --main-shadow-color: #00000081;
 
     /* Big blob that contains the other blobs */
     --body-background-gradient: #11112c;
@@ -220,7 +220,7 @@
 
 [data-theme='purple-dark'] {
     --main-background-gradient: #4e4dad, #954ac9, #A964D9;;
-    --main-shadow-color: black;
+    --main-shadow-color: #000000a9;
 
     --heading-background-gradient: #4D259D;
     --heading-text-color: azure;
@@ -319,7 +319,7 @@
 /* Seasonal themes */
 [data-theme='halloween'] {
     --main-background-gradient: #363C4C, #2b2b2b;
-    --main-shadow-color: black;
+    --main-shadow-color: #0000008e;
 
     /* Heading */
     --heading-background-gradient: #6FD18B;
