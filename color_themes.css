@@ -42,8 +42,8 @@
         /* Accent color 1 */
         --checkbox-checked-color: #0077ff;
 
-        /* Accent color 2 */
-        --accent-color-2: var(--checkbox-checked-color);
+        /* Accent color 2, for hyperlinks */
+        --accent-color-2: #005cc4;
 
         /* Accent contrast */
         --accent-contrast: white;
@@ -82,6 +82,7 @@
     --button-text: #cbc7c0;
 
     --checkbox-checked-color: #dc9e29;
+    --accent-color-2: #dc9e29;
     --accent-contrast: black;
 }
 
@@ -148,6 +149,7 @@
     --button-text: #d0fefd;
 
     --checkbox-checked-color: #dafc00;
+    --accent-color-2: #dafc00;
     --accent-contrast: black;
 }
 
@@ -181,6 +183,7 @@
     --button-text: #e5dfd4;
 
     --checkbox-checked-color: #8fcbff;
+    --accent-color-2: #8fcbff;
     --accent-contrast: #132641;
 }
 
@@ -215,6 +218,7 @@
     --button-text: #212048;
 
     --checkbox-checked-color: #cd94da;
+    --accent-color-2: #cd94da;
     --accent-contrast: #11112c;
 }
 
@@ -245,6 +249,7 @@
     --button-text: white;
 
     --checkbox-checked-color: #e5ff00;
+    --accent-color-2: #e5ff00;
     --accent-contrast: #2a1952;
 }
 
@@ -279,6 +284,7 @@
     --button-text: #cccccc;
 
     --checkbox-checked-color: #e7bc2c;
+    --accent-color-2: #e7bc2c;
     --accent-contrast: black;
 }
 
@@ -313,6 +319,7 @@
     --button-text: black;
 
     --checkbox-checked-color: #0091d4;
+    --accent-color-2: #0091d4;
     --accent-contrast: white;
 }
 
