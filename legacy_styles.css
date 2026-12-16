@@ -1,5 +1,5 @@
 a {
-    color: var(--accent-color-2);
+    color: var(--checkbox-checked-color);
 }
 
 .align-center {
@@ -10,7 +10,6 @@ body {
     background-image: linear-gradient(var(--main-background-gradient));
     background-repeat: no-repeat;
     min-height: 100vh;
-    margin: 0;
     padding-left: 40px;
     padding-right: 40px;
     transition: 0.5s ease-in;
@@ -22,20 +21,19 @@ body, textarea {
 }
 
 .box-padding {
-    padding: 40px 40px 0 40px;
+    padding: 20px;
 }
 
 button {
     background-image: linear-gradient(var(--button-background-gradient));
     color: var(--button-text);
     box-shadow: 0px 2px 4px var(--main-shadow-color);
-    padding: 8px;
+    padding: 5px;
     border: 1px solid var(--input-border-color);
     border-radius: 5px;
-    width: 100px;
+    width: 75px;
     margin-right: 20px;
     transition: all 0.1s ease-out;
-    font-size: 15px;
 }
 
 button:hover {
@@ -62,10 +60,10 @@ button:active {
 
 .content-background {
     background-image: linear-gradient(var(--body-background-gradient));
-    box-shadow: 0 0 18px var(--main-shadow-color);
-    /*
+    box-shadow: 6px 6px 18px var(--main-shadow-color);
+    padding: 30px;
+    border-radius: 40px;
     border: 2px solid var(--body-border-color);
-    */
     transition: 0.5s ease-in;
 }
 
@@ -73,16 +71,15 @@ button:active {
     cursor: pointer;
 }
 
-.pad-10 {
-    padding: 10px;
+.extrasContainer {
+    box-shadow: 0px 2px 4px var(--main-shadow-color);
+    border-radius: 20px;
+    border: 1px solid var(--content-border-color);
+    color: var(--heading-text-color);
 }
 
-.pad-20 {
-    padding: 20px;
-}
-
-.pad-40 {
-    padding: 40px;
+.extrasHeading {
+    border-radius: 18px 18px 0 0;
 }
 
 .false-button {
@@ -91,23 +88,15 @@ button:active {
 
 .false-button:hover {
     background-color: var(--checkbox-checked-color);
-    color: var(--accent-contrast);
+    color: var(--body-background-gradient);
 }
 
 .false-button:active {
     color: var(--checkbox-checked-color);
 }
 
-fieldset {
-    border: 1px solid var(--input-border-color);
-}
-
 .flex {
     display: flex;
-}
-
-.flex-column {
-    flex-direction: column;
 }
 
 .footer {
@@ -126,7 +115,7 @@ fieldset {
 }
 
 h2 {
-    margin: 0;
+    margin-top: 0;
 }
 
 h3 {
@@ -135,14 +124,14 @@ h3 {
 }
 
 h4 {
-    margin: 0 0 10px 0;
+    margin-top: 0;
 }
 
 .heading-box {
     background-image: linear-gradient(var(--heading-background-gradient));
-    /*
-    border: 40px solid var(--content-border-color);
-    */
+    box-shadow: 0px 2px 4px var(--main-shadow-color);
+    border-radius: 20px;
+    border: 1px solid var(--content-border-color);
     color: var(--heading-text-color);
 }
 
@@ -159,10 +148,6 @@ h4 {
 
 input[type=checkbox] {
     accent-color: var(--checkbox-checked-color);
-}
-
-.justify-center {
-    justify-content: center;
 }
 
 .line-spacing {
@@ -183,8 +168,7 @@ ol li {
 }
 
 p {
-    margin: 0 0 10px 0;
-    font-size: 14px;
+    margin: 0;
 }
 
 .padding-results-left {
@@ -192,7 +176,7 @@ p {
 }
 
 .page-wrapper {
-    max-width: 800px;
+    max-width: 1000px;
     margin: 0 auto;
 }
 
@@ -201,12 +185,9 @@ p {
 }
 
 .return-box {
-    /*
     background-color: var(--content-background-color);
     box-shadow: 0px 2px 4px var(--main-shadow-color);
-    
     border-radius: 20px;
-    */
     border: 1px solid var(--content-border-color);
     min-height: 100px;
 }
@@ -241,9 +222,12 @@ select {
 .snippet-box {
     background-image: linear-gradient(var(--content-background-color));
     box-shadow: 0px 2px 4px var(--main-shadow-color);
-    /*
+    border-radius: 20px;
     border: 1px solid var(--content-border-color);
-    */
+
+    /* Spacing between the three boxes */
+    margin-top: 20px;
+    margin-bottom: 20px;
 }
 
 .snippetText {
@@ -271,6 +255,7 @@ textarea:focus {
 
 .toast {
     position: fixed;
+    bottom: 24px;
     left: 50%;
     transform: translateX(-50%);
     background: #2d3748;
@@ -291,8 +276,8 @@ textarea:focus {
 
 @media screen and (max-width: 750px) {
     body {
-        padding-left: 0;
-        padding-right: 0;
+        padding-left: 10px;
+        padding-right: 10px;
         transition: 0.5s ease-in;
     }
 
@@ -302,6 +287,8 @@ textarea:focus {
     }
 
     .content-background {
+        padding: 15px;
+        border-radius: 30px;
         transition: 0.5s ease-in;
     }
     

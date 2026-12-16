@@ -2,13 +2,13 @@
 <html>
 
 <head>
-    <title>Alt Extractor</title>
+    <title>New Alt Extractor</title>
     <!--Made by Jonathan Bitner-->
 
     <link rel="shortcut icon" type="x-icon" href="favicon.ico">
 
     <script src="functions.js" type="text/javascript"></script>
-    <link rel="stylesheet" href="colorThemes.css">
+    <link rel="stylesheet" href="color_themes.css">
     <link rel="stylesheet" href="styles.css">
 
     <!--Vercel Web Analytics-->
@@ -22,20 +22,25 @@
 <body>
     <div class="page-wrapper content-background">
         <!-- Heading -->
-        <div id="heading" class="heading-box box-padding">
+        <div id="heading" class="flex flex-column heading-box pad-40 align-center justify-center">
             <H2>Alt Extractor</H2>
             <p>Returns a list of drug names from a denial language (DL) snippet. Link to <a href="https://docs.google.com/spreadsheets/d/1kdpV-JfrHLCFgcZo6ny40mA8KO2WLCoLQ7B2dgv_Er8/edit?gid=83427420#gid=83427420" target="_blank">Pharmacy Denial Language 4.0</a></p>
-            <p>Try out the <a href="newIndex.html">new style</a></p>
         </div>
 
+
+
+
         <!-- Snippet box and buttons -->
-        <div id="inputAndRequirements" class="snippet-box box-padding">
+        <div id="inputAndRequirements" class="box-padding">
+            <div>
+                <h4>Paste TextExpander snippet here, then click Extract:</h4>
+            </div>
 
             <div id="inputs">
                 <textarea
                     id="textInput"
                     class="snippetText"
-                    placeholder="paste TextExpander snippet here, then click Extract"
+                    placeholder="start typing ..."
                     rows='20';></textarea>
 
                 <div id="buttons" class="buttons">
@@ -46,17 +51,33 @@
             </div>
         </div>
 
-        <!-- Results -->
-        <div class="return-box box-padding">
-            <h4>Result:</h4>
-            <div id="superDiv" class="padding-results-left">
-            </div>
+        <div class="pad-10 flex justify-center">
+            <div class="toast" id="toastNotification">Copied to clipboard!</div>
         </div>
+
+        <div class="pad-40">
+            <fieldset>
+                <legend>Result</legend>
+
+                <div class="pad-10">
+                    <!--
+                    <div>
+                        <h4>Result:</h4>
+                    </div>
+                    -->
+                    <div id="superDiv"></div>
+                </div>
+            </fieldset>
+        </div>
+
         <br>
 
+
+
+
         <!-- Extras -->
-        <div class="extrasContainer">
-            <div class="extrasHeading box-padding flex align-center cursor-pointer false-button"  onclick="showList()">
+        <div>
+            <div class="pad-20 flex align-center cursor-pointer false-button"  onclick="showList()">
                 <span id="extrasDivAdd" class="material-symbols-outlined showContent">
                 add
                 </span>
@@ -68,7 +89,7 @@
                 <h3>Extras</h3>
             </div>
         
-            <div id="extrasDiv" class="hideContent box-padding">
+            <div id="extrasDiv" class="hideContent pad-20">
                 
                 <div id="footer" class="footer-box">
                     <div id="requirements" class="column">
@@ -93,15 +114,22 @@
                         <select
                             id="themeSelect"
                             onchange="changeTheme(this.value)">
-                                <option value="black-dark">Black (dark)</option>
-                                <option value="blue-light">Blue (light)</option>
-                                <option value="blue-dark">Blue (dark)</option>
-                                <option value="green-dark">Green (dark)</option>
-                                <option value="indigo-dark">Indigo (dark)</option>
-                                <option value="orange-light">Orange (light)</option>
-                                <option value="purple-dark">Purple (dark)</option>
-                                <option value="red-dark">Red (dark)</option>
-                                <option value="rose-gold-light">Rose gold (light)</option>
+                                <optgroup label="standard colors">
+                                    <option value="black-dark">Black (dark)</option>
+                                    <option value="blue-light">Blue (light)</option>
+                                    <option value="blue-dark">Blue (dark)</option>
+                                    <option value="green-dark">Green (dark)</option>
+                                    <option value="indigo-dark">Indigo (dark)</option>
+                                    <option value="orange-light">Orange (light)</option>
+                                    <option value="purple-dark">Purple (dark)</option>
+                                    <option value="red-dark">Red (dark)</option>
+                                    <option value="rose-gold-light">Rose gold (light)</option>
+                                </optgroup>
+                                <optgroup label="seasonal themes">
+                                    <option value="halloween">Halloween (dark)</option>
+                                    <option value="winter-holiday-dark">Winter holidays (dark)</option>
+                                    <option value="winter-holiday-light">Winter holidays (light)</option>
+                                </optgroup>
                         </select>
                     </div>
 
@@ -116,7 +144,7 @@
             </div>    
         </div>
     </div>
-    <div class="toast" id="toastNotification">Copied to clipboard!</div>
+    <!--<div class="toast" id="toastNotification">Copied to clipboard!</div>-->
 
     <br>
 </body>
